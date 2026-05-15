@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Task workflow diagram</title>
+  <desc id="desc">Task status workflow from pending assignment to manager review and completion, with rework, delay, and cancellation states.</desc>
+  <defs>
+    <style>
+      .bg{fill:#ffffff}.title{fill:#0f172a;font:700 24px Inter,Segoe UI,Arial}.sub{fill:#475569;font:500 16px Inter,Segoe UI,Arial}.box{fill:#f8fafc;stroke:#94a3b8;stroke-width:2}.done{fill:#ecfdf5;stroke:#22c55e;stroke-width:2}.warn{fill:#fffbeb;stroke:#f59e0b;stroke-width:2}.bad{fill:#fef2f2;stroke:#ef4444;stroke-width:2}.label{fill:#0f172a;font:700 15px Inter,Segoe UI,Arial}.small{fill:#475569;font:500 13px Inter,Segoe UI,Arial}.line{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="420"/>
+  <text x="60" y="52" class="title">Task Lifecycle</text>
+  <text x="60" y="82" class="sub">Employees update progress and submit work. Managers review, approve, reject, or request rework within their project scope.</text>
+  <g transform="translate(58 136)">
+    <rect class="box" width="136" height="72" rx="10"/>
+    <text x="31" y="33" class="label">PENDING</text>
+    <text x="24" y="55" class="small">Created task</text>
+  </g>
+  <g transform="translate(238 136)">
+    <rect class="box" width="136" height="72" rx="10"/>
+    <text x="27" y="33" class="label">ASSIGNED</text>
+    <text x="23" y="55" class="small">Owner selected</text>
+  </g>
+  <g transform="translate(418 136)">
+    <rect class="box" width="150" height="72" rx="10"/>
+    <text x="19" y="33" class="label">IN_PROGRESS</text>
+    <text x="24" y="55" class="small">Work underway</text>
+  </g>
+  <g transform="translate(626 136)">
+    <rect class="warn" width="142" height="72" rx="10"/>
+    <text x="26" y="33" class="label">SUBMITTED</text>
+    <text x="20" y="55" class="small">Manager review</text>
+  </g>
+  <g transform="translate(828 136)">
+    <rect class="done" width="142" height="72" rx="10"/>
+    <text x="27" y="33" class="label">COMPLETED</text>
+    <text x="25" y="55" class="small">Approved work</text>
+  </g>
+  <g transform="translate(626 276)">
+    <rect class="warn" width="160" height="72" rx="10"/>
+    <text x="14" y="33" class="label">REWORK_REQUIRED</text>
+    <text x="25" y="55" class="small">Changes needed</text>
+  </g>
+  <g transform="translate(1006 136)">
+    <rect class="bad" width="136" height="72" rx="10"/>
+    <text x="27" y="33" class="label">CANCELLED</text>
+    <text x="30" y="55" class="small">Stopped task</text>
+  </g>
+  <g transform="translate(418 276)">
+    <rect class="bad" width="150" height="72" rx="10"/>
+    <text x="41" y="33" class="label">DELAYED</text>
+    <text x="20" y="55" class="small">Deadline risk</text>
+  </g>
+  <path class="line" d="M194 172 H230"/>
+  <path class="line" d="M374 172 H410"/>
+  <path class="line" d="M568 172 H618"/>
+  <path class="line" d="M768 172 H820"/>
+  <path class="line" d="M970 172 H998"/>
+  <path class="line" d="M697 208 V268"/>
+  <path class="line" d="M626 312 C560 312 550 226 502 212"/>
+  <path class="line" d="M493 208 V268"/>
+  <text x="787" y="156" class="small">Approve</text>
+  <text x="650" y="252" class="small">Reject or rework</text>
+  <text x="516" y="254" class="small">Risk flag</text>
+</svg>

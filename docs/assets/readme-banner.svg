@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Task and Employee Management System</title>
+  <desc id="desc">A professional dashboard-style banner for a task and employee management platform.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.48" stop-color="#164e63"/>
+      <stop offset="1" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020617" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <g opacity="0.18">
+    <path d="M0 290 C160 240 240 330 390 278 C560 218 655 235 792 286 C945 342 1056 276 1200 230 L1200 360 L0 360 Z" fill="#ffffff"/>
+    <path d="M0 83 C160 47 272 120 430 77 C610 28 730 54 880 107 C1016 155 1110 99 1200 62 L1200 0 L0 0 Z" fill="#ffffff"/>
+  </g>
+  <g transform="translate(72 70)">
+    <text x="0" y="0" fill="#d1fae5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">FULL STACK WORKFORCE OPERATIONS</text>
+    <text x="0" y="58" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" font-weight="800">Smart Task &amp; Employee</text>
+    <text x="0" y="112" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" font-weight="800">Management System</text>
+    <text x="0" y="158" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21">Role-based dashboards, task workflows, reports, automation, and local AI assistance.</text>
+    <g transform="translate(0 198)">
+      <rect x="0" y="0" width="126" height="36" rx="6" fill="#ecfeff" fill-opacity="0.16"/>
+      <text x="20" y="24" fill="#ecfeff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Flask API</text>
+      <rect x="142" y="0" width="126" height="36" rx="6" fill="#ecfeff" fill-opacity="0.16"/>
+      <text x="162" y="24" fill="#ecfeff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">React UI</text>
+      <rect x="284" y="0" width="126" height="36" rx="6" fill="#ecfeff" fill-opacity="0.16"/>
+      <text x="304" y="24" fill="#ecfeff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">MySQL</text>
+      <rect x="426" y="0" width="126" height="36" rx="6" fill="#ecfeff" fill-opacity="0.16"/>
+      <text x="446" y="24" fill="#ecfeff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Ollama AI</text>
+    </g>
+  </g>
+  <g transform="translate(742 58)" filter="url(#shadow)">
+    <rect width="380" height="244" rx="18" fill="url(#panel)" stroke="#bae6fd" stroke-opacity="0.34"/>
+    <rect x="28" y="30" width="324" height="42" rx="8" fill="#f8fafc" fill-opacity="0.18"/>
+    <circle cx="51" cy="51" r="9" fill="#22c55e"/>
+    <rect x="72" y="43" width="124" height="14" rx="7" fill="#f8fafc" fill-opacity="0.78"/>
+    <rect x="236" y="43" width="82" height="14" rx="7" fill="#67e8f9" fill-opacity="0.78"/>
+    <g transform="translate(28 100)">
+      <rect width="94" height="88" rx="10" fill="#f8fafc" fill-opacity="0.16"/>
+      <rect x="18" y="19" width="58" height="10" rx="5" fill="#f8fafc" fill-opacity="0.86"/>
+      <rect x="18" y="42" width="38" height="28" rx="5" fill="#22c55e"/>
+      <rect x="62" y="34" width="12" height="36" rx="5" fill="#67e8f9"/>
+    </g>
+    <g transform="translate(142 100)">
+      <rect width="94" height="88" rx="10" fill="#f8fafc" fill-opacity="0.16"/>
+      <rect x="18" y="19" width="54" height="10" rx="5" fill="#f8fafc" fill-opacity="0.86"/>
+      <circle cx="47" cy="55" r="22" fill="none" stroke="#67e8f9" stroke-width="10"/>
+      <path d="M47 33 A22 22 0 0 1 69 55" fill="none" stroke="#22c55e" stroke-width="10"/>
+    </g>
+    <g transform="translate(256 100)">
+      <rect width="96" height="88" rx="10" fill="#f8fafc" fill-opacity="0.16"/>
+      <rect x="18" y="18" width="60" height="10" rx="5" fill="#f8fafc" fill-opacity="0.86"/>
+      <rect x="18" y="44" width="60" height="9" rx="4" fill="#22c55e"/>
+      <rect x="18" y="62" width="42" height="9" rx="4" fill="#67e8f9"/>
+    </g>
+  </g>
+</svg>
